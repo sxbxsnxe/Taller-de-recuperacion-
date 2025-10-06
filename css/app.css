@@ -5,7 +5,7 @@ body {
 }
 
 header {
-    background: #2c3e50;
+    background: #000000;
     color: white;
     padding: 10px 20px;
     text-align: right;
@@ -16,7 +16,7 @@ header {
 }
 
 #logoutBtn {
-    background: red;
+    background: rgb(211, 18, 18);
     color: white;
     border: none;
     padding: 5px 10px;
@@ -30,7 +30,7 @@ header {
 
 h1 {
     text-align: center;
-    color: #2c3e50;
+    color: #000000;
     margin: 20px 0;
 }
 
@@ -93,7 +93,7 @@ h1 {
 .stat-card span {
     font-size: 24px;
     font-weight: bold;
-    color: #0066cc;
+    color: #000305;
 }
 
 .table-container {
