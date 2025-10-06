@@ -1,0 +1,125 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: white;
+}
+
+header {
+    background: #2c3e50;
+    color: white;
+    padding: 10px 20px;
+    text-align: right;
+}
+
+.user-info {
+    display: inline-block;
+}
+
+#logoutBtn {
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+#logoutBtn:hover {
+    background: darkred;
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin: 20px 0;
+}
+
+.filters {
+    background: #f0f0f0;
+    padding: 15px;
+    margin: 20px;
+    border: 1px solid #ccc;
+}
+
+.form-group {
+    margin-bottom: 10px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group select {
+    width: 300px;  
+    padding: 5px;
+    border: 1px solid #ccc;
+}
+
+.aprendiz-info {
+    background: #f0f0f0;
+    padding: 15px;
+    margin: 20px;
+    border: 1px solid #ccc;
+}
+
+.info-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 10px;
+}
+
+.juicios-stats {
+    display: flex;
+    gap: 20px;
+    margin: 20px;
+}
+
+.stat-card {
+    background: #e0e0e0;
+    padding: 15px;
+    border: 1px solid #ccc;
+    text-align: center;
+    flex: 1;
+}
+
+.stat-card h3 {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.stat-card span {
+    font-size: 24px;
+    font-weight: bold;
+    color: #0066cc;
+}
+
+.table-container {
+    margin: 20px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background: #e0e0e0;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 2px solid #ccc;
+    margin-top: 20px;
+}

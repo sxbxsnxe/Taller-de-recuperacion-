@@ -1,0 +1,54 @@
+body {
+    font-family: Arial;
+    background: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.contenedor-login {
+    background: white;
+    padding: 30px;
+    border: 1px solid #ccc;
+    width: 300px;
+}
+
+.logo-sena {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.logo-sena img {
+    width: 80px;
+}
+
+.titulo-login {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.grupo-input {
+    margin-bottom: 15px;
+}
+
+.grupo-input input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+}
+
+.boton-ingresar {
+    width: 100%;
+    padding: 10px;
+    background: #070708;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.boton-ingresar:hover {
+    background: #000000;
+}
+

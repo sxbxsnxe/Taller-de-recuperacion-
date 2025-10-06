@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juicios Evaluativos</title>
+    <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+    <header>
+        <div class="user-info">
+            Usuario: <span id="userName"></span> 
+            <button id="logoutBtn">Salir</button>
+        </div>
+    </header>
+
+    <h1>Sistema de Juicios Evaluativos</h1>
+    
+    <div class="filters">
+        <div class="form-group">
+            <label for="fichaSelect">Seleccione Ficha:</label>
+            <select id="fichaSelect">
+                <option value="">SELECCIONE</option>
+            </select>
+        </div>
+        
+        <div class="form-group">
+            <label for="programaInput">Programa:</label>
+            <input type="text" id="programaInput" readonly>
+        </div>
+        
+        <div class="form-group">
+            <label for="aprendizSelect">Seleccione Aprendiz:</label>
+            <select id="aprendizSelect">
+                <option value="">SELECCIONE APRENDIZ</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="aprendiz-info">
+        <div class="info-row">
+            <div class="form-group">
+                <label for="nombresInput">Nombres:</label>
+                <input type="text" id="nombresInput" readonly>
+            </div>
+            
+            <div class="form-group">
+                <label for="apellidosInput">Apellidos:</label>
+                <input type="text" id="apellidosInput" readonly>
+            </div>
+        </div>
+        
+        <div class="form-group">
+            <label for="estadoInput">Estado Aprendiz:</label>
+            <input type="text" id="estadoInput" readonly>
+        </div>
+    </div>
+
+    <div class="juicios-stats">
+        <div class="stat-card">
+            <h3>Total Juicios Evaluados</h3>
+            <span id="totalEvaluados">0</span>
+        </div>
+        
+        <div class="stat-card">
+            <h3>Total Juicios por Evaluar</h3>
+            <span id="totalPorEvaluar">0</span>
+        </div>
+    </div>
+
+    <div class="table-container">
+        <table id="juiciosTable">
+            <thead>
+                <tr>
+                    <th>Competencia</th>
+                    <th>Resultado de Aprendizaje</th>
+                    <th>Juicio Evaluación</th>
+                    <th>Fecha y Hora</th>
+                    <th>Instructor que Evaluó</th>
+                </tr>
+            </thead>
+            <tbody>
+            </tbody>
+        </table>
+    </div>
+
+    <footer>
+        <p><strong>Elaborado por :</strong> Sebastian Garces</p>
+        <p><strong>Tecnólogo en Análisis y Desarrollo de Software</strong></p>
+        <p><strong>Ficha 3064975</strong></p>
+        <p>GFPI-F-135 V04</p>
+    </footer>
+
+    <script src="js/valingreso.js"></script>
+    <script src="js/fichaadso.js"></script>
+    <script src="js/aprendizficha.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
